@@ -25,6 +25,7 @@ Our code is organized around four test scripts, which can be run directly:
 - `test_sy_generate.py` — synthetic data generation experiments.
 - `test_mall.py` — experiment on the Mall dataset.
 - `test_sbi.py` — experiment on HumanBody2 dataset.
+- `test_subspace.py` — subspace recovery experiments.
 
 ## Visual results
 
